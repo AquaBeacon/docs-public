@@ -1,0 +1,10 @@
+.env
+.env.*
+.local/
+__pycache__/
+/contest/
+/presentations/
+/video-plan/
+/archive/
+*.pptx
+*.xlsx
